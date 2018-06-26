@@ -4,4 +4,5 @@ slackメモにあるやつの中でマークダウン方式や重要と思った
 ## 項目
 随時増やしていきたい  
 1. [WSL での UECdaの動かし方](https://github.com/IK1995/slackmemo/wiki/WSL-ubuntu%E3%81%A7%E3%81%AE-UECda%E3%82%B5%E3%83%BC%E3%83%90%E3%83%BC%E3%81%AE%E5%8B%95%E3%81%8B%E3%81%97%E6%96%B9)  
-2. [windows上で書いたシェルスクリプトをWSLで動かす方法](https://github.com/IK1995/slackmemo/wiki/WSL-ubuntu%E3%81%A7%E3%81%AE-UECda%E3%82%B5%E3%83%BC%E3%83%90%E3%83%BC%E3%81%AE%E5%8B%95%E3%81%8B%E3%81%97%E6%96%B9)
+2. [windows上で書いたシェルスクリプトをWSLで動かす方法](https://github.com/IK1995/slackmemo/wiki/WSL-ubuntu%E3%81%A7%E3%81%AE-UECda%E3%82%B5%E3%83%BC%E3%83%90%E3%83%BC%E3%81%AE%E5%8B%95%E3%81%8B%E3%81%97%E6%96%B9)  
+3. [C言語版UECdaで試合数を変更する方法](https://github.com/IK1995/slackmemo/wiki/C%E8%A8%80%E8%AA%9E%E7%89%88UECda%E3%82%B5%E3%83%BC%E3%83%90%E3%83%BC%E3%81%A7%E8%A9%A6%E5%90%88%E6%95%B0%E3%82%92%E5%A4%89%E6%9B%B4%E3%81%99%E3%82%8B%E6%96%B9%E6%B3%95)  
