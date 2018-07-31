@@ -81,7 +81,7 @@ tndhms.exeはありません。なくても問題ないです
 ## X　server のインストール
 ### PCにインストール
 Xming等がありますがVcXsrvを今回は導入します（Xserverならどれでもいいっぽい？）　　  
-最新版だしいろいろ簡単そうなのでVcsrvにします　　  
+最新版だしいろいろ簡単そうなのでVcXsrvにします　　  
 https://sourceforge.net/projects/vcxsrv/　　  
 ↑ココに移動しDownload　　    
 ダウンロード後exeを起動、next連打で完了まで進む　　  
