@@ -8,6 +8,8 @@ UECdaのサイトから過去プログラムをダウンロードしたものを
 jn16(2016無差別級)
 ### 変更の必要なし
 kou2(2015ライト級優勝), paoon(2012無差別級優勝), Party(2012ライト級優勝)
+### 中間ファイルが邪魔系(make clean後, makeで解決)
+snowl
 ## 変更方法
 以下のサイトを参考にする  
 [Ubuntu日本語フォーラム / math.h へのリンクがうまくいかない](https://forums.ubuntulinux.jp/viewtopic.php?id=13673)  
